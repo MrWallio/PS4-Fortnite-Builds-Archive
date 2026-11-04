@@ -128,8 +128,8 @@ This is the existing modified FPKG: recording is enabled and the PSN sign-in pro
 </thead>
 <tbody>
 <tr>
-<td width="320"><strong>3.0</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.44</td>
-<td width="520">Not uploaded</td>
+<td width="320"><strong>3.0</strong><br><code>CL-3901517</code><br>PS4&nbsp;v1.44</td>
+<td width="520"><a href="https://drive.google.com/file/d/1-DuBEu9ddYwiqk-WiNTR36o65lgMi0Fm/view?usp=drive_link">Google Drive</a></td>
 </tr>
 <tr>
 <td width="320"><strong>3.1</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.45</td>
