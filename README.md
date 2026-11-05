@@ -26,7 +26,7 @@ This catalog includes **OT11** (version 1 that is only on the fortnite disc) and
 </tbody>
 </table>
 
-This is the existing modified FPKG: recording is enabled and the PSN sign-in prompt is bypassed. Backend work is still required for gameplay.
+This is a modified FPKG. No other dumps here have any changes, just this one: recording/clipping is enabled and the PSN sign-in prompt is bypassed and just asks for epic email and password. Backend redirects are still required for gameplay.
 
 ## Early Builds
 
