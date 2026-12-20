@@ -1,5 +1,7 @@
 # PS4 Fortnite Builds Archive
 
+**Apologies for not completing this sooner. I need to upgrade my NAS before adding more builds as all builds add up to about 16 terabytes. I am trying to think of a solution for storage space problems.**
+
 An archive of all* PS4 Fortnite builds for **CUSA07022** (US version). All of them are decrypted, dumped straight from my jailbroken PS4 with no modifications to the game files.
 
 **Jump to:** [Chapter 1](#chapter-1) · [Chapter 2](#chapter-2) · [Chapter 3](#chapter-3) · [Chapter 4](#chapter-4) · [Chapter 5](#chapter-5) · [Chapter 6](#chapter-6) · [Chapter 7](#chapter-7)
