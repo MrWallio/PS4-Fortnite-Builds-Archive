@@ -4,13 +4,13 @@
 
 An archive of all* PS4 Fortnite builds for **CUSA07022** (US version). All of them are decrypted, dumped straight from my jailbroken PS4 with no modifications to the game files.
 
-**Jump to:** [Chapter 1](#chapter-1) · [Chapter 2](#chapter-2) · [Chapter 3](#chapter-3) · [Chapter 4](#chapter-4) · [Chapter 5](#chapter-5) · [Chapter 6](#chapter-6) · [Chapter 7](#chapter-7) · [Fortnite Infinite](#fortnite-infinite)
+**Jump to:** [Chapter 1](#chapter-1) · [Chapter 2](#chapter-2) · [Chapter 3](#chapter-3) · [Chapter 4](#chapter-4) · [Chapter 5](#chapter-5) · [Chapter 6](#chapter-6) · [Chapter 7](#chapter-7)
 
 Each build is listed with its **Fortnite version**, **CL**, and **PS4 package version**. **Not uploaded** means no archive download is currently published; it does not mean the build is lost, I just haven't gotten to dumping it yet.
 
-As of **December 20, 2026**, this catalog covers **394 US PS4 updates** listed by [ORBISPatches](https://orbispatches.com/CUSA07022), through **Fortnite v44.10 (PS4 5.31)**. The pre-release **OT11** build is listed separately.
+This catalog includes **OT11** (version 1 that is only on the fortnite disc) and all subsequent **394 updates** listed on [ORBISPatches](https://orbispatches.com/CUSA07022) as of December 20, 2026.
 
-**What does ? mean?** The Fortnite version is provisional when the sources establish the release period but do not directly identify the US PS4 package. **CL pending** and `CL-clgoeshere` mark changelists that still need PS4 verification.
+**What does ? mean?** The Fortnite version match is **unconfirmed**: I used AI to find the dates of when those patches were published and correlated them to fortnite version at the time, I will add the correct clarified version and CL when I dump the version.
 
 *It's every build link documented, the retail pkg files are publicly available and downloadable online but they are encrypted and unmodifiable, this repo takes all of the publicly documented and archived downloads for CUSA7022 and decrypts them so you can freely load them onto your console and modify them for your own projects.
 
@@ -56,11 +56,11 @@ This is a modified FPKG. No other dumps here have any changes, just this one: re
 </thead>
 <tbody>
 <tr>
-<td width="320"><strong>1.6.4</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.20</td>
+<td width="320"><strong>1.6.4 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.20</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>1.7.2</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.23</td>
+<td width="320"><strong>1.7.2 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.23</td>
 <td width="520">Not uploaded</td>
 </tr>
 </tbody>
@@ -76,19 +76,19 @@ This is a modified FPKG. No other dumps here have any changes, just this one: re
 </thead>
 <tbody>
 <tr>
-<td width="320"><strong>1.8.0</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.24</td>
+<td width="320"><strong>1.8.0 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.24</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>1.8.2</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.28</td>
+<td width="320"><strong>1.8.2 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.28</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>1.9-era hotfix <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.30</td>
+<td width="320"><strong>1.9.0 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.30</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>1.9.1</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.31</td>
+<td width="320"><strong>1.9.1 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v1.31</td>
 <td width="520">Not uploaded</td>
 </tr>
 </tbody>
@@ -2034,15 +2034,13 @@ This is a modified FPKG. No other dumps here have any changes, just this one: re
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>42.40.1 <sup>?</sup></strong><br><code>CL pending</code><br>PS4&nbsp;v5.25<br>October 20 Fortnitemares maintenance. <a href="https://mp1st.com/title-updates-and-patches/fortnite-update-5-25-released-on-october-20-to-fix-issues">PS4 release</a></td>
+<td width="320"><strong>42.40.1 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.25</td>
 <td width="520">Not uploaded</td>
 </tr>
 </tbody>
 </table>
 
-### Season 5: Treasure Hunters (v43.xx)
-
-Chapter 7 Season 5 introduced Crossbones Isle and One Piece powers on November 1. [Epic's season announcement](https://www.fortnite.com/news/fortnite-treasure-hunters-the-greatest-adventure-of-all-time)
+### Season 5 (v43.xx)
 
 <table>
 <thead>
@@ -2050,15 +2048,15 @@ Chapter 7 Season 5 introduced Crossbones Isle and One Piece powers on November 1
 </thead>
 <tbody>
 <tr>
-<td width="320"><strong>43.00</strong><br><code>CL pending</code><br>PS4&nbsp;v5.26<br>Treasure Hunters launch. <a href="https://mp1st.com/title-updates-and-patches/fortnite-update-43-00-released-via-patch-1-000-237-5-26">PS4 release</a></td>
+<td width="320"><strong>43.00</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.26</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>43.10</strong><br><code>CL pending</code><br>PS4&nbsp;v5.27<br>November 12 content update. <a href="https://updatecrazy.com/fortnite-update-5-27-patch-notes-update-v43-10/">PS4 release</a></td>
+<td width="320"><strong>43.10</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.27</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>43.11 <sup>?</sup></strong><br><code>CL pending</code><br>PS4&nbsp;v5.28<br>Late-season update. <a href="https://beebom.com/fortnite-downtime-details-v43-11/">Fortnite release</a></td>
+<td width="320"><strong>43.11 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.28</td>
 <td width="520">Not uploaded</td>
 </tr>
 </tbody>
@@ -2068,23 +2066,21 @@ Chapter 7 Season 5 introduced Crossbones Isle and One Piece powers on November 1
 
 ### Season 1 (v44.xx)
 
-Fortnite Infinite debuted December 5 with Barrier Bay and a new Infinite Rarity weapon tier. The December 17 update added Winterfest 2026. [Epic's launch announcement](https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning) · [Winterfest 2026](https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home)
-
 <table>
 <thead>
 <tr><th width="320">Build</th><th width="520">Download</th></tr>
 </thead>
 <tbody>
 <tr>
-<td width="320"><strong>44.00</strong><br><code>CL pending</code><br>PS4&nbsp;v5.29<br>Infinite Season 1 launch. <a href="https://updatecrazy.com/fortnite-update-5-29-patch-notes-update-v44-00/">PS4 release</a></td>
+<td width="320"><strong>44.00</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.29</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>44.00.1 <sup>?</sup></strong><br><code>CL pending</code><br>PS4&nbsp;v5.30<br>Follow-up maintenance patch. <a href="https://updatecrazy.com/fortnite-update-5-30-patch-notes-for-ps4-pc-and-xbox-one/">PS4 release</a></td>
+<td width="320"><strong>44.00.1 <sup>?</sup></strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.30</td>
 <td width="520">Not uploaded</td>
 </tr>
 <tr>
-<td width="320"><strong>44.10</strong><br><code>CL pending</code><br>PS4&nbsp;v5.31<br>Winterfest 2026. <a href="https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242">PS4 release</a></td>
+<td width="320"><strong>44.10</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v5.31</td>
 <td width="520">Not uploaded</td>
 </tr>
 </tbody>
@@ -2096,7 +2092,7 @@ Fortnite Infinite debuted December 5 with Barrier Bay and a new Infinite Rarity 
 - [Epic Games release notes](https://dev.epicgames.com/documentation/en-us/fortnite/whats-new-in-unreal-editor-for-fortnite) — release timeline used to research provisional matches.
 - [llamaqwerty/fortnite-builds-archive](https://github.com/llamaqwerty/fortnite-builds-archive) — inspiration for the season-based catalog format.
 
-ORBISPatches supplies the US package inventory and publisher changelogs. Release-day sources help match recent packages to Fortnite versions. OT11 is listed separately with its Archive.org source.
+The patch inventory includes only versions actually listed by ORBISPatches; OT11 is listed separately from the Archive.org source. Missing PS4 version numbers have not been invented, and PC changelists have not been reused as PS4 changelists.
 
 
 ## Missing builds
