@@ -401,7 +401,7 @@ This is a modified FPKG. No other dumps here have any changes, just this one: re
 </tr>
 <tr>
 <td width="320"><strong>7.40</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v2.02</td>
-<td width="520">Not uploaded</td>
+<td width="520"><a href="https://drive.google.com/file/d/1_OemnAUChmFx-VbhOILf1swXVb0uRS8e/view?usp=sharing">Google Drive</a></td>
 </tr>
 <tr>
 <td width="320"><strong>7.40.1</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v2.03</td>
@@ -501,7 +501,7 @@ This is a modified FPKG. No other dumps here have any changes, just this one: re
 </tr>
 <tr>
 <td width="320"><strong>9.10</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v2.22</td>
-<td width="520">Not uploaded</td>
+<td width="520"><a href="https://drive.google.com/file/d/1yjydDWlTyJuQvPwiPC_M35-D-28tsnRJ/view?usp=sharing">Google Drive</a></td>
 </tr>
 <tr>
 <td width="320"><strong>9.10.1</strong><br><code>CL-clgoeshere</code><br>PS4&nbsp;v2.23</td>
